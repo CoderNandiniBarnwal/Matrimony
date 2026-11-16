@@ -114,7 +114,7 @@ function EducationQualification() {
   };
 
   return (
-    <div className="min-h-screen bg-[#fffaf5]">
+    <div className=" bg-[#fffaf5]">
       <div className="w-[95%] sm:w-[90%] max-w-[1200px] mx-auto my-6 md:my-10 border border-gray-200 shadow-lg rounded-xl overflow-hidden py-8 px-5 sm:px-8 md:px-10 lg:px-12">
         <h1 className="text-3xl sm:text-4xl font-serif text-center text-[#8b0038] mb-8">
           Education Qualification

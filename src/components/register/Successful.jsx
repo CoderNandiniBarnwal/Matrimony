@@ -1,12 +1,15 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import { FaAddressCard, FaHandshake } from "react-icons/fa6";
+import { FaHandshake } from "react-icons/fa6";
+import { IoIosContacts } from "react-icons/io";
+import { TbHeartHandshake } from "react-icons/tb";
+
 
 function RegistrationSuccess() {
   const navigate = useNavigate();
 
   return (
-    <div className="min-h-screen bg-[#fffaf5] flex items-center justify-center py-10 px-4">
+    <div className="bg-[#fffaf5] flex items-center justify-center py-10 px-4">
       <div className="w-full max-w-[1200px] mx-auto">
 
         <div className="flex flex-col md:flex-row gap-6">
@@ -15,7 +18,7 @@ function RegistrationSuccess() {
           <div className="w-full md:w-1/2 border border-gray-200 rounded-xl shadow-lg bg-white p-6 sm:p-8 md:p-10 flex flex-col items-center text-center">
 
             <div className="w-20 h-20 rounded-full bg-[#8b0038]/10 flex items-center justify-center mb-6">
-              <FaAddressCard className="text-4xl text-[#8b0038]" />
+              <IoIosContacts className="text-8xl text-[#8b0038]" />
             </div>
 
             <h1 className="text-2xl sm:text-3xl font-serif text-[#8b0038] mb-4">
@@ -41,7 +44,7 @@ function RegistrationSuccess() {
           <div className="w-full md:w-1/2 border border-gray-200 rounded-xl shadow-lg bg-white p-6 sm:p-8 md:p-10 flex flex-col items-center text-center">
 
             <div className="w-20 h-20 rounded-full bg-[#8b0038]/10 flex items-center justify-center mb-6">
-              <FaHandshake className="text-4xl text-[#8b0038]" />
+              <TbHeartHandshake className="text-8xl text-[#8b0038]" />
             </div>
 
             <h2 className="text-2xl sm:text-3xl font-serif text-[#8b0038] mb-4">
@@ -56,7 +59,7 @@ function RegistrationSuccess() {
 
             <button
               type="button"
-              onClick={() => navigate("/partnerPreferences")}
+              onClick={() => navigate("/ppbasicinformation")}
               className="mt-auto w-full sm:w-auto bg-[#8b0038] text-white px-6 py-3 rounded-md hover:bg-[#70002d] transition duration-300"
             >
               Add Partner Preference
